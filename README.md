@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:58a6ff&height=220&section=header&text=Shaik%20Mohammed%20Junaid&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%20%26%20Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20Full-Stack&descAlignY=58&descSize=16" alt="Header" width="100%"/>
+<img src="https://github.com/smjunaid-dev/smjunaid-dev/blob/main/profile.svg" alt="Header" width="100%"/>
 
 <a href="https://github.com/smjunaid-dev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=B.Tech+CSE+(AI+%26+Data+Science)+%C2%B7+SRM+University+AP;Researching+graph-based+recommender+systems;PageRank+%C2%B7+LightGCN+%C2%B7+PyTorch;Open+to+SWE+and+AI%2FML+internships" alt="Typing intro"/>
