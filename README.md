@@ -6,7 +6,7 @@
 <a href="https://github.com/smjunaid-dev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=B.Tech+CSE+(AI+%26+Data+Science)+%C2%B7+SRM+University+AP;Researching+graph-based+recommender+systems;PageRank+%C2%B7+LightGCN+%C2%B7+PyTorch;Open+to+SWE+and+AI%2FML+internships" alt="Typing intro"/>
 </a>
-
+  
 <br/><br/>
 
 <a href="https://linkedin.com/in/shaik-mohammed-junaid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
