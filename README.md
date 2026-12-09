@@ -15,7 +15,7 @@
 
 <br/>
 
-🖼️ IMAGE SLOT 1 (optional): profile photo or 3D avatar. Save as assets/profile.png, then uncomment:
+
 <img src="https://github.com/smjunaid-dev/smjunaid-dev/blob/main/profile.svg" width="160" alt="Shaik Mohammed Junaid"/>
 
 </div>
