@@ -26,8 +26,8 @@
 <div align="center">
 
 | 🎓 Education | 🔬 Research | 💼 Internships | 🎯 Seeking |
-|:---:|:---:|:---:|:---:|:---:|
-| Shaik Mohammed Junaid | B.Tech CSE (AI & DS)<br/>SRM University AP<br/>2023 – 2027 | Hybrid movie recommender<br/>PageRank + LightGCN | Microsoft x Edunet<br/>Trinwo Solutions<br/>BlueStock | SWE and AI/ML<br/>internships and<br/>entry-level roles |
+|:---:|:---:|:---:|:---:|
+| B.Tech CSE (AI & DS)<br/>SRM University AP<br/>2023 – 2027 | Hybrid movie recommender<br/>PageRank + LightGCN | Microsoft x Edunet<br/>Trinwo Solutions<br/>BlueStock | SWE and AI/ML<br/>internships and<br/>entry-level roles |
 
 </div>
 
