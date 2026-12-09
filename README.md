@@ -155,19 +155,6 @@ AI simulated-experience platform for students and entrepreneurs.
 
 ---
 
-## 🧊 3D Contribution Graph
-
-<div align="center">
-
-<!-- Appears after the GitHub Action in .github/workflows/profile-3d.yml runs once (Actions tab → Run workflow). -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
-  <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg" width="100%">
-</picture>
-
-</div>
-
----
 
 ## 📊 GitHub Activity
 
@@ -193,15 +180,6 @@ AI simulated-experience platform for students and entrepreneurs.
 
 ---
 
-## 🧩 Problem Solving
-
-I practice data structures and algorithms on LeetCode.
-
-<div align="center">
-<a href="https://leetcode.com/u/junaid18/"><img src="https://img.shields.io/badge/LeetCode-junaid18-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/></a>
-</div>
-
----
 
 ## 📫 Let's Connect
 
