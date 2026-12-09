@@ -1,35 +1,74 @@
-<!-- HEADER -->
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:58a6ff&height=190&section=header&text=Shaik%20Mohammed%20Junaid&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20Full-Stack&descAlignY=58&descSize=16" alt="Header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:58a6ff&height=220&section=header&text=Shaik%20Mohammed%20Junaid&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%20%26%20Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20Full-Stack&descAlignY=58&descSize=16" alt="Header" width="100%"/>
 
 <a href="https://github.com/smjunaid-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=B.Tech+CSE+(AI+%26+Data+Science)+%C2%B7+SRM+University+AP;Researching+graph-based+recommender+systems;Open+to+SWE+and+AI%2FML+internships" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=B.Tech+CSE+(AI+%26+Data+Science)+%C2%B7+SRM+University+AP;Researching+graph-based+recommender+systems;PageRank+%C2%B7+LightGCN+%C2%B7+PyTorch;Open+to+SWE+and+AI%2FML+internships" alt="Typing intro"/>
 </a>
 
-<br/>
+<br/><br/>
 
 <a href="https://linkedin.com/in/shaik-mohammed-junaid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://leetcode.com/u/junaid18/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 <a href="mailto:mohammedjunaid_shaik@srmap.edu.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
+<br/>
+
+<!-- 🖼️ IMAGE SLOT 1 (optional): profile photo or 3D avatar. Save as assets/profile.png, then uncomment:
+<img src="./assets/profile.png" width="160" alt="Shaik Mohammed Junaid"/>
+-->
+
 </div>
 
 ---
 
-## 👋 About
+## 📌 At a Glance
 
-B.Tech student (**2023–2027**) in **Computer Science (AI & Data Science)** at **SRM University AP**, with a **minor in Finance**. I build data analysis workflows, machine learning models and web applications.
+<div align="center">
 
-|  |  |
-|---|---|
-| 🔬 **Research** | Hybrid movie recommendation system using graph-based methods: **PageRank** and **LightGCN** |
-| 💼 **Experience** | Internships at **Microsoft x Edunet**, **Trinwo Solutions** (led a 5-member team) and **BlueStock** |
-| 🎯 **Looking for** | Software engineering and AI/ML internships and entry-level roles |
+| 🎓 Education | 🔬 Research | 💼 Internships | 🎯 Seeking |
+|:---:|:---:|:---:|:---:|
+| B.Tech CSE (AI & DS)<br/>SRM University AP<br/>2023 – 2027 | Hybrid movie recommender<br/>PageRank + LightGCN | Microsoft x Edunet<br/>Trinwo Solutions<br/>BlueStock | SWE and AI/ML<br/>internships and<br/>entry-level roles |
+
+</div>
+
+---
+
+## 👋 About Me
+
+I'm a B.Tech student in **Computer Science (AI & Data Science)** at **SRM University AP**, with a **minor in Finance**. I work on data analysis, machine learning and web applications, and I like projects that connect a model to something people can actually use, whether that is a Streamlit interface, a REST API or a full-stack web app.
+
+Right now I'm doing research on a **hybrid movie recommendation system** that uses graph-based methods such as **PageRank** and **LightGCN**. I'm looking for **software engineering and AI/ML internship and entry-level opportunities**.
+
+---
+
+## 🧭 Current Focus
+
+- 🔬 Researching a hybrid movie recommendation system with graph-based methods (PageRank, LightGCN)
+- 🧠 Building machine learning projects with Scikit-learn and PyTorch
+- 🌐 Developing full-stack and backend applications (REST APIs, MySQL, MongoDB)
+- 💹 Combining my Finance minor with data work, as in my fintech data pipeline internship
+
+---
+
+## 💼 Experience
+
+| Role | Organization | What I worked on |
+|---|---|---|
+| **Intern** | **Microsoft x Edunet** | Built the [Career Path Predictor](https://github.com/smjunaid-dev/Career-Path-Predictor): Scikit-learn model with a Streamlit interface |
+| **Intern, Team Lead** | **Trinwo Solutions** | Led a 5-member team building a [full-stack dating platform](https://github.com/smjunaid-dev/-Web-Based-Dating-Platform-Full-Stack-) |
+| **Intern** | **BlueStock** | REST APIs and MySQL work for a fintech data pipeline ([IPO Backend](https://github.com/smjunaid-dev/ipo-backend)) |
 
 ---
 
 ## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,mysql,mongodb,pytorch,sklearn,pandas&theme=dark&perline=10" alt="Skills"/>
+
+</div>
 
 <table>
   <tr>
@@ -66,25 +105,69 @@ B.Tech student (**2023–2027**) in **Computer Science (AI & Data Science)** at 
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Context |
-|---|---|---|
-| [**Hybrid Movie Recommender**](https://github.com/smjunaid-dev/Hybrid_Movie_Recommender) | Hybrid recommender using graph-based methods (PageRank, LightGCN) | Ongoing research |
-| [**Career Path Predictor**](https://github.com/smjunaid-dev/Career-Path-Predictor) | Predicts career paths from student data with Scikit-learn and a Streamlit interface | Microsoft x Edunet internship |
-| [**Web-Based Dating Platform**](https://github.com/smjunaid-dev/-Web-Based-Dating-Platform-Full-Stack-) | Full-stack web application | Trinwo Solutions internship, team lead of 5 |
-| [**IPO Backend**](https://github.com/smjunaid-dev/ipo-backend) | REST APIs and MySQL work for a fintech data pipeline | BlueStock internship |
-| [**RealWorldEd**](https://github.com/smjunaid-dev/RealWorldEd-AI-Simulated-Experience-Platform) | AI simulated-experience platform for students and entrepreneurs | Personal project |
+### 🎬 Hybrid Movie Recommender: *ongoing research*
+Hybrid recommendation system built on graph-based methods, **PageRank** and **LightGCN**.
+[**View repository →**](https://github.com/smjunaid-dev/Hybrid_Movie_Recommender)
+
+<!-- 🖼️ IMAGE SLOT 2: architecture diagram or results chart. Save as assets/recommender.png, then uncomment:
+<p align="center"><img src="./assets/recommender.png" width="85%" alt="Hybrid recommender architecture"/></p>
+-->
+
+### 🧭 Career Path Predictor: *Microsoft x Edunet internship*
+Predicts career paths from student data using **Scikit-learn**, with a **Streamlit** interface.
+[**View repository →**](https://github.com/smjunaid-dev/Career-Path-Predictor)
+
+<!-- 🖼️ IMAGE SLOT 3: screenshot of the Streamlit app. Save as assets/career-predictor.png, then uncomment:
+<p align="center"><img src="./assets/career-predictor.png" width="85%" alt="Career Path Predictor screenshot"/></p>
+-->
+
+### 💞 Web-Based Dating Platform: *Trinwo Solutions internship*
+Full-stack web application, built while leading a **5-member team**.
+[**View repository →**](https://github.com/smjunaid-dev/-Web-Based-Dating-Platform-Full-Stack-)
+
+<!-- 🖼️ IMAGE SLOT 4: screenshot of the home or login page. Save as assets/dating-platform.png, then uncomment:
+<p align="center"><img src="./assets/dating-platform.png" width="85%" alt="Dating platform screenshot"/></p>
+-->
+
+### 📈 IPO Backend: *BlueStock internship*
+**REST APIs** and **MySQL** work for a fintech data pipeline.
+[**View repository →**](https://github.com/smjunaid-dev/ipo-backend)
+
+### 🎓 RealWorldEd
+AI simulated-experience platform for students and entrepreneurs.
+[**View repository →**](https://github.com/smjunaid-dev/RealWorldEd-AI-Simulated-Experience-Platform)
+
+<!-- 🖼️ IMAGE SLOT 5: screenshot or banner. Save as assets/realworlded.png, then uncomment:
+<p align="center"><img src="./assets/realworlded.png" width="85%" alt="RealWorldEd screenshot"/></p>
+-->
 
 <details>
-<summary><b>More repositories</b></summary>
+<summary><b>📂 More repositories</b></summary>
 <br/>
 
-- [Article_pagerank](https://github.com/smjunaid-dev/Article_pagerank)
-- [Grocer-Ease-MyVersion](https://github.com/smjunaid-dev/Grocer-Ease-MyVersion)
-- [bluestock-warmup](https://github.com/smjunaid-dev/bluestock-warmup)
-- [BlackJack](https://github.com/smjunaid-dev/BlackJack)
-- [my-blogs](https://github.com/smjunaid-dev/my-blogs): notes, drafts and code samples on web development, AI and learning
+| Repository | Notes |
+|---|---|
+| [Article_pagerank](https://github.com/smjunaid-dev/Article_pagerank) | Related to my PageRank work |
+| [Grocer-Ease-MyVersion](https://github.com/smjunaid-dev/Grocer-Ease-MyVersion) | My version of Grocer-Ease |
+| [bluestock-warmup](https://github.com/smjunaid-dev/bluestock-warmup) | BlueStock internship warm-up work |
+| [BlackJack](https://github.com/smjunaid-dev/BlackJack) | Blackjack game |
+| [my-blogs](https://github.com/smjunaid-dev/my-blogs) | Notes, drafts and code samples on web development, AI and learning |
 
 </details>
+
+---
+
+## 🧊 3D Contribution Graph
+
+<div align="center">
+
+<!-- Appears after the GitHub Action in .github/workflows/profile-3d.yml runs once (Actions tab → Run workflow). -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
+  <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg" width="100%">
+</picture>
+
+</div>
 
 ---
 
@@ -112,8 +195,20 @@ B.Tech student (**2023–2027**) in **Computer Science (AI & Data Science)** at 
 
 ---
 
-## 📫 Contact
+## 🧩 Problem Solving
+
+I practice data structures and algorithms on LeetCode.
+
+<div align="center">
+<a href="https://leetcode.com/u/junaid18/"><img src="https://img.shields.io/badge/LeetCode-junaid18-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/></a>
+</div>
+
+---
+
+## 📫 Let's Connect
+
+I'm open to **software engineering** and **AI/ML** internships and entry-level roles. The best ways to reach me:
 
 📧 [mohammedjunaid_shaik@srmap.edu.in](mailto:mohammedjunaid_shaik@srmap.edu.in) &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/shaik-mohammed-junaid) &nbsp;·&nbsp; 🧩 [LeetCode](https://leetcode.com/u/junaid18/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:0A66C2&height=90&section=footer" alt="Footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:0A66C2&height=110&section=footer" alt="Footer" width="100%"/>
